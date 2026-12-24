@@ -707,15 +707,9 @@ footer {
     min-width: 0;
 }
 
-.footer-grid > div:nth-child(2) {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.footer-grid > div:nth-child(2) a {
+.footer-grid > div:nth-child(2) > a {
     display: block;
-    width: auto;
+    width: fit-content;
     margin-bottom: 8px;
 }
 
