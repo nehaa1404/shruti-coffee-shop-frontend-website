@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shruti Coffee Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Shruti Coffee Shop<span></span></a>
+    <nav>
+      <a href="index.html" class="active">home</a>
+      <a href="#menu">menu</a>
+      <a href="#about">about</a>
+      <a href="#contact">contact us</a>
+    </nav>
+    <a href="#menu" class="btn-outline">order now</a>
+  </header>
+
+
+
+  <section class="banner">
+    <img src="images/shruti-cafe-.jpg" alt="Shruti Coffee Shop">
+  </section>
+
+
+
+
+
+  <section class="explore" id="menu">
+    <h2>Explore our menu</h2>
+    <p>Order your favourite food here</p>
+    <p>Pick a category to see what's brewing. Everything is made fresh to order.</p>
+    <div class="categories" id="categories"></div>
+    <hr>
+    <h2 id="menu-title">All items</h2>
+    <div class="items" id="items"></div>
+  </section>
+
+
+
+
+
+
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1></h1>
+      <p></p>
+      <a href="#menu" class="btn-white"> </a>
+    </div>
+
+    <img src="images/cafee2.png" alt="" class="hero-img" onerror="this.style.display='none'">
+
+  </section>
+
+
+
+
+
+
+<section class="about" id="contact">
+
+  <h2>Get in Touch With Us</h2>
+
+  <p>Have a question or want to know more? We'd love to hear from you!</p>https://sahil.devlyhub.in/#projects
+
+
+  <div class="contact-details">
+
+    <div class="contact-item">
+      <h3>📞 Call</h3>
+      <a href="tel:+919307XXXX61">+91-9307XXXX61</a>
+    </div>
+
+    <div class="contact-item">
+      <h3>✉️ Email</h3>
+      <a href="mailto:nehaingale1891@gmail.com">
+        nehaingale1891@gmail.com
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <h3>📍Find </h3>
+      <p>Pune, India</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="new">Shruti Coffee Shop<span></span></a>
+        <p>Shruti Coffee Shop serves fresh coffee and bakes right in the heart of the city.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#menu">Menu</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+91-9307XXXX61</p>
+        <p>nehaingale1891@gmail.com</p>
+        <p>Pune, India</p>
+      </div>
+      <div>
+        <h4>Subscribe</h4>
+        <p>Get updates, offers, and more.</p>
+        <input type="email" placeholder="Enter your email">
+        <button class="btn-fill">Subscribe</button>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Shruti Coffee Shop. All rights reserved. Made with 💕 by Neha 💌</span>
+      <a href="#" class="top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+<script>
+const links = document.querySelectorAll(".navbar nav a");
+const sections = document.querySelectorAll("section[id]");
+
+function updateNav() {
+    let current = [...sections].filter(s => scrollY >= s.offsetTop - 150).pop()?.id || "home";
+    links.forEach(a => a.classList.toggle("active", a.hash === "#" + current));
+}
+
+window.addEventListener("scroll", updateNav);
+updateNav();
+</script>
+
+
+
+
+</body>
+</html>
